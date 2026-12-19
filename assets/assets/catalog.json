@@ -1,0 +1,642 @@
+{
+  "categories": [
+    {
+      "id": "fresh",
+      "name": {
+        "en": "Fresh produce",
+        "ar": "خضار وفواكه",
+        "ku": "سەوزە و فێقی"
+      },
+      "photo": "tile:0",
+      "position": 0
+    },
+    {
+      "id": "dairy",
+      "name": {
+        "en": "Dairy & eggs",
+        "ar": "ألبان وبيض",
+        "ku": "شیرەمەنی و هێک"
+      },
+      "photo": "tile:4",
+      "position": 1
+    },
+    {
+      "id": "bakery",
+      "name": {
+        "en": "Bakery",
+        "ar": "مخبوزات",
+        "ku": "نان و پەیستە"
+      },
+      "photo": "tile:6",
+      "position": 2
+    },
+    {
+      "id": "meat",
+      "name": {
+        "en": "Meat & poultry",
+        "ar": "لحوم ودواجن",
+        "ku": "گوشت و مریشک"
+      },
+      "photo": "tile:8",
+      "position": 3
+    },
+    {
+      "id": "drinks",
+      "name": {
+        "en": "Drinks",
+        "ar": "مشروبات",
+        "ku": "ڤەخوارن"
+      },
+      "photo": "tile:9",
+      "position": 4
+    },
+    {
+      "id": "snacks",
+      "name": {
+        "en": "Sweets",
+        "ar": "حلويات",
+        "ku": "شیرینی"
+      },
+      "photo": "tile:10",
+      "position": 5
+    },
+    {
+      "id": "pantry",
+      "name": {
+        "en": "Pantry",
+        "ar": "مواد غذائية",
+        "ku": "خوارن"
+      },
+      "photo": "tile:11",
+      "position": 6
+    },
+    {
+      "id": "clean",
+      "name": {
+        "en": "Cleaning",
+        "ar": "منظفات",
+        "ku": "پاککەر"
+      },
+      "photo": "tile:12",
+      "position": 7
+    },
+    {
+      "id": "home",
+      "name": {
+        "en": "Household",
+        "ar": "مستلزمات البيت",
+        "ku": "پێدڤیێن مالێ"
+      },
+      "photo": "tile:13",
+      "position": 8
+    },
+    {
+      "id": "care",
+      "name": {
+        "en": "Personal care",
+        "ar": "عناية شخصية",
+        "ku": "چاڤدێریا کەسی"
+      },
+      "photo": "tile:14",
+      "position": 9
+    },
+    {
+      "id": "frozen",
+      "name": {
+        "en": "Frozen food",
+        "ar": "مجمّدات",
+        "ku": "خوارنێن بەستی"
+      },
+      "photo": "tile:15",
+      "position": 10
+    }
+  ],
+  "brands": [
+    {
+      "id": "Orchard",
+      "name": "Orchard"
+    },
+    {
+      "id": "Meadow",
+      "name": "Meadow"
+    },
+    {
+      "id": "Daily Bake",
+      "name": "Daily Bake"
+    },
+    {
+      "id": "Grand Select",
+      "name": "Grand Select"
+    },
+    {
+      "id": "Homekind",
+      "name": "Homekind"
+    }
+  ],
+  "products": [
+    {
+      "id": "item00",
+      "name": {
+        "en": "Strawberries",
+        "ar": "فراولة",
+        "ku": "توفرەنگی"
+      },
+      "category": "fresh",
+      "brand": "Orchard",
+      "price": 3000,
+      "original": 4000,
+      "unit": {
+        "en": "250 g",
+        "ar": "250 غم",
+        "ku": "250 گرام"
+      },
+      "subcategory": "Berries",
+      "description": {
+        "en": "Ripe red berries for breakfast or dessert. Keep chilled.",
+        "ar": "فراولة حمراء ناضجة للفطور أو الحلويات. تُحفظ مبردة.",
+        "ku": "توفرەنگیێن گەهشتی بۆ تێشتێ یان شیرینیان. د ساردکەرێ دا بهێلن."
+      },
+      "images": [
+        "tile:0"
+      ],
+      "stock": 25,
+      "featured": true,
+      "weekly": true,
+      "popularity": 50,
+      "active": true
+    },
+    {
+      "id": "item01",
+      "name": {
+        "en": "Hass avocado",
+        "ar": "أفوكادو هاس",
+        "ku": "ئەڤۆکادۆ"
+      },
+      "category": "fresh",
+      "brand": "Orchard",
+      "price": 2250,
+      "original": 3000,
+      "unit": {
+        "en": "1 piece",
+        "ar": "حبة واحدة",
+        "ku": "١ دانە"
+      },
+      "subcategory": "Fruit",
+      "description": {
+        "en": "Creamy Hass avocado for toast and salads.",
+        "ar": "أفوكادو بقوام كريمي للخبز والسلطات.",
+        "ku": "ئەڤۆکادۆ بۆ نان و زەلاەتێ."
+      },
+      "images": [
+        "tile:1"
+      ],
+      "stock": 9,
+      "featured": true,
+      "weekly": true,
+      "popularity": 49,
+      "active": true
+    },
+    {
+      "id": "item02",
+      "name": {
+        "en": "Cavendish bananas",
+        "ar": "موز كافنديش",
+        "ku": "مۆز"
+      },
+      "category": "fresh",
+      "brand": "Orchard",
+      "price": 1500,
+      "original": 2000,
+      "unit": {
+        "en": "1 kg",
+        "ar": "1 كغم",
+        "ku": "1 کیلۆ"
+      },
+      "subcategory": "Fruit",
+      "description": {
+        "en": "A sweet bunch for snacks and smoothies.",
+        "ar": "موز حلو للوجبات الخفيفة والعصائر.",
+        "ku": "مۆزا شیرین بۆ ڤەخوارن و ناڤبەرا ژەمان."
+      },
+      "images": [
+        "tile:2"
+      ],
+      "stock": 30,
+      "featured": false,
+      "weekly": true,
+      "popularity": 48,
+      "active": true
+    },
+    {
+      "id": "item03",
+      "name": {
+        "en": "Vine tomatoes",
+        "ar": "طماطم عنقودية",
+        "ku": "باژانێن سۆر"
+      },
+      "category": "fresh",
+      "brand": "Orchard",
+      "price": 1000,
+      "original": 0,
+      "unit": {
+        "en": "1 kg",
+        "ar": "1 كغم",
+        "ku": "1 کیلۆ"
+      },
+      "subcategory": "Vegetables",
+      "description": {
+        "en": "Juicy tomatoes for a fresh chopped salad.",
+        "ar": "طماطم طازجة مناسبة للسلطة.",
+        "ku": "باژانێن فرێش بۆ زەلاەتێ."
+      },
+      "images": [
+        "tile:3"
+      ],
+      "stock": 4,
+      "featured": false,
+      "weekly": false,
+      "popularity": 47,
+      "active": true
+    },
+    {
+      "id": "item04",
+      "name": {
+        "en": "Whole milk",
+        "ar": "حليب كامل الدسم",
+        "ku": "شیرێ پڕ چەوری"
+      },
+      "category": "dairy",
+      "brand": "Meadow",
+      "price": 2000,
+      "original": 2500,
+      "unit": {
+        "en": "1 L",
+        "ar": "1 لتر",
+        "ku": "1 لیتر"
+      },
+      "subcategory": "Milk",
+      "description": {
+        "en": "Pasteurized whole milk. Keep refrigerated.",
+        "ar": "حليب كامل الدسم مبستر. يحفظ مبرداً.",
+        "ku": "شیرێ پاستەریزەکری. د ساردکەرێ دا بهێلن."
+      },
+      "images": [
+        "tile:4"
+      ],
+      "stock": 15,
+      "featured": true,
+      "weekly": false,
+      "popularity": 46,
+      "active": true
+    },
+    {
+      "id": "item05",
+      "name": {
+        "en": "Farm eggs",
+        "ar": "بيض المزرعة",
+        "ku": "هێکێن گوندی"
+      },
+      "category": "dairy",
+      "brand": "Meadow",
+      "price": 1500,
+      "original": 0,
+      "unit": {
+        "en": "6 pack",
+        "ar": "6 حبات",
+        "ku": "6 دانە"
+      },
+      "subcategory": "Eggs",
+      "description": {
+        "en": "Six brown eggs in a protective carton.",
+        "ar": "ست بيضات بقشر بني في علبة كرتون.",
+        "ku": "شەش هێک د کارتۆنەکێ دا."
+      },
+      "images": [
+        "tile:5"
+      ],
+      "stock": 40,
+      "featured": false,
+      "weekly": false,
+      "popularity": 45,
+      "active": true
+    },
+    {
+      "id": "item06",
+      "name": {
+        "en": "Butter croissants",
+        "ar": "كرواسون بالزبدة",
+        "ku": "کرواسان ب نڤیشکی"
+      },
+      "category": "bakery",
+      "brand": "Daily Bake",
+      "price": 2500,
+      "original": 3000,
+      "unit": {
+        "en": "2 pack",
+        "ar": "قطعتان",
+        "ku": "2 دانە"
+      },
+      "subcategory": "Pastry",
+      "description": {
+        "en": "Flaky, buttery pastry. Contains wheat and milk.",
+        "ar": "عجينة هشة بالزبدة. تحتوي على القمح والحليب.",
+        "ku": "کرواسان ب نڤیشکی. گەنم و شیر تێدایە."
+      },
+      "images": [
+        "tile:6"
+      ],
+      "stock": 12,
+      "featured": true,
+      "weekly": false,
+      "popularity": 44,
+      "active": true
+    },
+    {
+      "id": "item07",
+      "name": {
+        "en": "Sourdough loaf",
+        "ar": "خبز بالخميرة الطبيعية",
+        "ku": "نانێ ترش"
+      },
+      "category": "bakery",
+      "brand": "Daily Bake",
+      "price": 2000,
+      "original": 0,
+      "unit": {
+        "en": "450 g",
+        "ar": "450 غم",
+        "ku": "450 گرام"
+      },
+      "subcategory": "Bread",
+      "description": {
+        "en": "A crusty wheat loaf with a soft centre.",
+        "ar": "رغيف قمح بقشرة مقرمشة ولب طري.",
+        "ku": "نانێ گەنمی ب ناڤەکێ نەرم."
+      },
+      "images": [
+        "tile:7"
+      ],
+      "stock": 16,
+      "featured": false,
+      "weekly": false,
+      "popularity": 43,
+      "active": true
+    },
+    {
+      "id": "item08",
+      "name": {
+        "en": "Chicken breast",
+        "ar": "صدور دجاج",
+        "ku": "سینگێ مریشکی"
+      },
+      "category": "meat",
+      "brand": "Meadow",
+      "price": 5500,
+      "original": 6500,
+      "unit": {
+        "en": "1 kg",
+        "ar": "1 كغم",
+        "ku": "1 کیلۆ"
+      },
+      "subcategory": "Poultry",
+      "description": {
+        "en": "Boneless, skinless chicken. Cook thoroughly.",
+        "ar": "صدور بدون جلد أو عظم. تُطهى جيداً.",
+        "ku": "سینگێ مریشکی بێ پێست و هەستی. باش بپێژن."
+      },
+      "images": [
+        "tile:8"
+      ],
+      "stock": 6,
+      "featured": false,
+      "weekly": true,
+      "popularity": 42,
+      "active": true
+    },
+    {
+      "id": "item09",
+      "name": {
+        "en": "Orange juice",
+        "ar": "عصير البرتقال",
+        "ku": "شەربەتا پرتەقالێ"
+      },
+      "category": "drinks",
+      "brand": "Orchard",
+      "price": 2750,
+      "original": 0,
+      "unit": {
+        "en": "750 ml",
+        "ar": "750 مل",
+        "ku": "750 مل"
+      },
+      "subcategory": "Juice",
+      "description": {
+        "en": "Orange juice with pulp. Shake before serving.",
+        "ar": "عصير برتقال مع اللب. يُرج قبل التقديم.",
+        "ku": "شەربەتا پرتەقالێ. بەری ڤەخوارنێ بهەژینن."
+      },
+      "images": [
+        "tile:9"
+      ],
+      "stock": 20,
+      "featured": true,
+      "weekly": false,
+      "popularity": 41,
+      "active": true
+    },
+    {
+      "id": "item10",
+      "name": {
+        "en": "Milk chocolate",
+        "ar": "شوكولاتة بالحليب",
+        "ku": "چوکلێت ب شیری"
+      },
+      "category": "snacks",
+      "brand": "Grand Select",
+      "price": 1750,
+      "original": 2250,
+      "unit": {
+        "en": "100 g",
+        "ar": "100 غم",
+        "ku": "100 گرام"
+      },
+      "subcategory": "Chocolate",
+      "description": {
+        "en": "Smooth milk chocolate in bite-size squares.",
+        "ar": "شوكولاتة ناعمة بالحليب مقسمة إلى مربعات.",
+        "ku": "چوکلێتا شیری یا پارچەکری."
+      },
+      "images": [
+        "tile:10"
+      ],
+      "stock": 22,
+      "featured": false,
+      "weekly": false,
+      "popularity": 40,
+      "active": true
+    },
+    {
+      "id": "item11",
+      "name": {
+        "en": "Basmati rice",
+        "ar": "أرز بسمتي",
+        "ku": "برنجێ بەسمەتی"
+      },
+      "category": "pantry",
+      "brand": "Grand Select",
+      "price": 11250,
+      "original": 12750,
+      "unit": {
+        "en": "4.5 kg",
+        "ar": "4.5 كغم",
+        "ku": "4.5 کیلۆ"
+      },
+      "subcategory": "Rice",
+      "description": {
+        "en": "Aromatic long-grain rice for pilaf.",
+        "ar": "أرز عطري طويل الحبة لتحضير البرياني.",
+        "ku": "برنجێ درێژ و بێهنخۆش بۆ بریانیێ."
+      },
+      "images": [
+        "tile:11"
+      ],
+      "stock": 34,
+      "featured": false,
+      "weekly": true,
+      "popularity": 39,
+      "active": true
+    },
+    {
+      "id": "item12",
+      "name": {
+        "en": "Laundry liquid",
+        "ar": "سائل غسيل الملابس",
+        "ku": "شلاڤا جلشۆرێ"
+      },
+      "category": "clean",
+      "brand": "Homekind",
+      "price": 6250,
+      "original": 7000,
+      "unit": {
+        "en": "2 L",
+        "ar": "2 لتر",
+        "ku": "2 لیتر"
+      },
+      "subcategory": "Laundry",
+      "description": {
+        "en": "Liquid detergent for coloured clothing.",
+        "ar": "منظف سائل للملابس الملونة.",
+        "ku": "شلاڤ بۆ شۆشتنا جلکێن ڕەنگین."
+      },
+      "images": [
+        "tile:12"
+      ],
+      "stock": 6,
+      "featured": false,
+      "weekly": true,
+      "popularity": 38,
+      "active": true
+    },
+    {
+      "id": "item13",
+      "name": {
+        "en": "Soft tissue rolls",
+        "ar": "ورق حمام ناعم",
+        "ku": "کاغەزێ نەرم"
+      },
+      "category": "home",
+      "brand": "Homekind",
+      "price": 2750,
+      "original": 0,
+      "unit": {
+        "en": "3 rolls",
+        "ar": "3 لفات",
+        "ku": "3 ڕۆل"
+      },
+      "subcategory": "Tissue",
+      "description": {
+        "en": "Soft two-ply bathroom tissue.",
+        "ar": "ورق حمام ناعم بطبقتين.",
+        "ku": "کاغەزێ نەرم یێ دوو قات."
+      },
+      "images": [
+        "tile:13"
+      ],
+      "stock": 16,
+      "featured": false,
+      "weekly": false,
+      "popularity": 37,
+      "active": true
+    },
+    {
+      "id": "item14",
+      "name": {
+        "en": "Rose hand wash",
+        "ar": "صابون يدين بالورد",
+        "ku": "سابوونا دەستان"
+      },
+      "category": "care",
+      "brand": "Homekind",
+      "price": 2250,
+      "original": 0,
+      "unit": {
+        "en": "350 ml",
+        "ar": "350 مل",
+        "ku": "350 مل"
+      },
+      "subcategory": "Soap",
+      "description": {
+        "en": "Rose-scented hand soap with a pump.",
+        "ar": "صابون سائل لليدين برائحة الورد.",
+        "ku": "سابوونا دەستان ب بێهنا گولێ."
+      },
+      "images": [
+        "tile:14"
+      ],
+      "stock": 24,
+      "featured": false,
+      "weekly": false,
+      "popularity": 36,
+      "active": true
+    },
+    {
+      "id": "item15",
+      "name": {
+        "en": "Garden peas",
+        "ar": "بازلاء مجمدة",
+        "ku": "بەزالیا بەستی"
+      },
+      "category": "frozen",
+      "brand": "Orchard",
+      "price": 1750,
+      "original": 0,
+      "unit": {
+        "en": "400 g",
+        "ar": "400 غم",
+        "ku": "400 گرام"
+      },
+      "subcategory": "Vegetables",
+      "description": {
+        "en": "Green peas, ready to cook from frozen.",
+        "ar": "بازلاء خضراء جاهزة للطهي مباشرة من المجمّدة.",
+        "ku": "بەزالیا کەسک یا بەستی بۆ لێنانێ."
+      },
+      "images": [
+        "tile:15"
+      ],
+      "stock": 0,
+      "featured": false,
+      "weekly": false,
+      "popularity": 35,
+      "active": true
+    }
+  ],
+  "settings": {
+    "id": 1,
+    "fee": 2000,
+    "threshold": 35000,
+    "minimum": 5000,
+    "usd_rate": 1310,
+    "online": false
+  }
+}
